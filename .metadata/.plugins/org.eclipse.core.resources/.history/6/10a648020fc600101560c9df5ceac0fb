@@ -1,0 +1,19 @@
+package com.Entity;
+
+import javax.persistence.Entity;
+import javax.persistence.Id;
+import javax.persistence.OneToMany;
+
+import lombok.Data;
+
+@Entity
+@Data
+public class Doctor {
+
+	@Id
+	String docid;
+	String name;
+	String exp;
+	@OneToMany
+	Patients patients;
+}

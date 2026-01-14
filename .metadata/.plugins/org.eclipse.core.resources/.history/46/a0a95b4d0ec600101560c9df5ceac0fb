@@ -1,0 +1,27 @@
+package com.Entity;
+
+import java.time.LocalDate;
+
+import javax.persistence.Entity;
+import javax.persistence.Id;
+import javax.persistence.ManyToMany;
+import javax.persistence.ManyToOne;
+import javax.persistence.OneToOne;
+
+import lombok.Data;
+
+@Entity
+@Data
+public class Patients {
+
+	@Id
+	String phoneNo;
+	String name;
+	String age;
+	LocalDate admit_date;
+	LocalDate recover_date;
+	@ManyToMany(mappedBy = "p")
+	Doctor d;
+	@OneToOne
+	Address addr;
+}

@@ -1,0 +1,38 @@
+package com.entity;
+
+import java.util.List;
+
+import javax.persistence.Entity;
+import javax.persistence.GeneratedValue;
+import javax.persistence.GenerationType;
+import javax.persistence.Id;
+import javax.persistence.ManyToMany;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Entity
+
+public class Subject {
+
+	@Id
+	//@GeneratedValue(strategy = GenerationType.IDENTITY)
+	Integer subid;
+	String sname;
+	Long no_of_days;
+	@ManyToMany(mappedBy = "subject")
+	List<Student> student;
+}
+/*
+ * Basic fundamental datastructure 
+ 1.Merge Sort
+ 2.Quick sort
+ 3.Binary search tree
+ 4.Singly linked list
+ 5.doubly linked list
+ 6.stack
+ 7.queue
+ 8.Binary tree
+ * */
+
